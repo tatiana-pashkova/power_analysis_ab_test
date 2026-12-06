@@ -1,4 +1,4 @@
-# 🧪 A/B Testing | Optimization of Website Conversion
+# 📈 A/B Testing | Optimization of Website Conversion
 
 ## 📌 Project Overview
 
